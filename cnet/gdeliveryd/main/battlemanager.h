@@ -1,0 +1,1 @@
+../battlemanager.h

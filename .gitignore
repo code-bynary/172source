@@ -1,0 +1,73 @@
+# Compiled binaries
+*.o
+*.a
+*.so
+*.so.*
+*.exe
+*.out
+
+# Libraries
+libcm.a
+libonline.a
+libTrace.a
+liblua.a
+libskill.so
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Makefiles generated
+.depend
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sql
+*.sqlite
+
+# Configuration files (podem conter senhas)
+*.conf.local
+*.cfg.local
+
+# Backup files
+*.bak
+*.original
+*~
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Editor
+tags
+.tags
+TAGS
+
+# OS specific
+Thumbs.db
+Desktop.ini
+
+# Custom build logs
+build.log
+error.log

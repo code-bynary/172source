@@ -1,0 +1,1 @@
+../s2cgamedatasend.hpp

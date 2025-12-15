@@ -1,0 +1,1 @@
+/home/gdeliveryd/script.lua

@@ -6,6 +6,16 @@
 *.exe
 *.out
 
+# Specific large binaries  
+cgame/gs/gs
+cnet/gdeliveryd/gdeliveryd
+cnet/gamed/gs
+cnet/gauthd/gauthd
+cnet/gamedbd/gamedbd
+cnet/glinkd/glinkd
+cnet/gfaction/gfactiond
+
+
 # Libraries
 libcm.a
 libonline.a
